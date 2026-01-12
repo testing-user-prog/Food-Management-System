@@ -1,0 +1,8 @@
+Burger,700
+Pasta,480
+Lemonade,450
+Fries,300
+Cake,500
+pizza,732
+salad,100
+icecream,100
