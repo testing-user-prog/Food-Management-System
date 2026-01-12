@@ -7,3 +7,9 @@ Full-fledged food management system program(without graphics). It keeps record o
 
 ->Copy all the files into your project folder and run the code.
 
+**Demo**
+
+Here is the demo of the project: 
+
+https://www.linkedin.com/posts/muhammad-zaid-bin-saad-0a926631b_full-fledged-food-management-system-program-activity-7347310430026969089-jwF5?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFEElwEBeMpEQ2Vml4vOmKSj2T2I37XH15g
+ 
